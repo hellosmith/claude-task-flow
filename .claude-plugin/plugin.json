@@ -1,0 +1,21 @@
+{
+  "name": "task-flow",
+  "version": "1.0.0",
+  "description": "Markdown-based development task plan management — add / recall / start / done / list + autonomous backlog runner",
+  "author": {
+    "name": "hellosmith",
+    "email": "dev@purpleworks.co.kr"
+  },
+  "repository": "https://github.com/hellosmith/claude-task-flow",
+  "homepage": "https://github.com/hellosmith/claude-task-flow",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "task-management",
+    "workflow",
+    "backlog",
+    "automation"
+  ],
+  "skills": "./skills/"
+}

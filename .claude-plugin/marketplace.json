@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "task-flow",
+  "description": "Markdown-based task plan workflow + autonomous runner for Claude Code teams",
+  "owner": {
+    "name": "hellosmith",
+    "email": "dev@purpleworks.co.kr"
+  },
+  "plugins": [
+    {
+      "name": "task-flow",
+      "description": "Manage development task plans as MD files under docs/tasks/{backlog,in-progress,done}/. Includes task-flow (add/recall/start/done/list) and task-runner (autonomous backlog implementation loop with build/lint/playwright/code-review verification).",
+      "version": "1.0.0",
+      "author": {
+        "name": "hellosmith",
+        "email": "dev@purpleworks.co.kr"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/hellosmith/claude-task-flow",
+      "tags": ["task-management", "workflow", "backlog", "automation", "korean"]
+    }
+  ]
+}
