@@ -45,6 +45,10 @@ ln -s ~/.claude-task-flow/skills/task-flow ~/.claude/skills/task-flow
 ln -s ~/.claude-task-flow/skills/task-runner ~/.claude/skills/task-runner
 ```
 
+### OpenAI Codex CLI 에서도 사용
+
+Codex CLI 에서 동일한 컨벤션으로 사용하려면 `~/.codex/AGENTS.md` 에 포인터를 두는 옵션 A 방식이 가장 가볍습니다. 셋업 단계 + 트러블슈팅은 [`docs/codex-setup.md`](./docs/codex-setup.md) 참조.
+
 ## 빠른 사용법
 
 ```text
